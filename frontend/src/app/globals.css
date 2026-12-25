@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Sakura — primary brand colour */
+  --color-sakura-50: #fdf2f6;
+  --color-sakura-100: #fce7ef;
+  --color-sakura-200: #fbcfe0;
+  --color-sakura-300: #f8a9c6;
+  --color-sakura-400: #f377a5;
+  --color-sakura-500: #e94d87;
+  --color-sakura-600: #d62f6c;
+  --color-sakura-700: #b42056;
+  --color-sakura-800: #951d4a;
+  --color-sakura-900: #7c1c41;
+  --color-sakura-950: #4c0a22;
+
+  /* Ink — neutral text and surfaces */
+  --color-ink-50: #f8f8fa;
+  --color-ink-100: #f0f0f3;
+  --color-ink-200: #e3e3e8;
+  --color-ink-300: #cbcbd4;
+  --color-ink-400: #9a9aa8;
+  --color-ink-500: #6e6e7d;
+  --color-ink-600: #545463;
+  --color-ink-700: #3f3f4c;
+  --color-ink-800: #292933;
+  --color-ink-900: #18181f;
+
+  --font-sans: var(--font-inter), var(--font-noto-jp), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), var(--font-noto-jp), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-ink-800 font-sans;
+  }
+
+  ::selection {
+    @apply bg-sakura-200 text-sakura-950;
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "Metadata": {
+    "title": "Bali Sakura Travel — Bali journeys for Japanese travelers",
+    "description": "Thoughtfully curated Bali tours, villas and experiences, designed for travelers from Japan."
+  },
+  "Brand": {
+    "name": "Bali Sakura",
+    "tagline": "Travel"
+  },
+  "Nav": {
+    "destinations": "Destinations",
+    "tours": "Tours",
+    "experiences": "Experiences",
+    "about": "About us",
+    "login": "Log in",
+    "signup": "Sign up",
+    "account": "My account",
+    "admin": "Admin dashboard",
+    "logout": "Log out",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Home": {
+    "eyebrow": "Bali, thoughtfully curated",
+    "title": "Discover Bali with the care you expect from home",
+    "subtitle": "Private tours, handpicked villas and Japanese-speaking support — every detail of your island journey, arranged with omotenashi.",
+    "primaryCta": "Start planning",
+    "secondaryCta": "Explore tours",
+    "features": {
+      "support": {
+        "title": "Japanese-speaking support",
+        "body": "Our team assists you before, during and after your trip — in your language."
+      },
+      "curated": {
+        "title": "Curated experiences",
+        "body": "Temples, rice terraces and coastlines chosen for comfort, quality and authenticity."
+      },
+      "safe": {
+        "title": "Travel with peace of mind",
+        "body": "Licensed guides, vetted partners and clear, transparent pricing."
+      }
+    }
+  },
+  "Footer": {
+    "rights": "© {year} Bali Sakura Travel. All rights reserved.",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service"
+  },
+  "Auth": {
+    "panelTitle": "Your Bali journey begins here",
+    "panelBody": "Join travelers from Japan who explore Bali with trusted local experts and Japanese-speaking support.",
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "newPassword": "New password"
+    },
+    "placeholders": {
+      "email": "you@example.com"
+    },
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "passwordHint": "At least 8 characters, with uppercase, lowercase and a number.",
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Log in to manage your bookings and saved trips.",
+      "submit": "Log in",
+      "forgot": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Create one",
+      "resetSuccess": "Your password has been updated. Please log in with your new password."
+    },
+    "signup": {
+      "title": "Create your account",
+      "subtitle": "Save trips, book tours and get personalised recommendations.",
+      "submit": "Create account",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log in",
+      "terms": "By creating an account you agree to our Terms of Service and Privacy Policy."
+    },
+    "forgot": {
+      "title": "Forgot your password?",
+      "subtitle": "Enter the email you signed up with and we'll send you a link to reset it.",
+      "submit": "Send reset link",
+      "sentTitle": "Check your inbox",
+      "sentBody": "If an account exists for {email}, we've sent a password reset link. It expires in 30 minutes.",
+      "backToLogin": "Back to log in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "subtitle": "Make it strong and unique to keep your account safe.",
+      "submit": "Reset password",
+      "missingToken": "This reset link is missing or incomplete. Please request a new one.",
+      "requestNew": "Request a new link"
+    },
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordMax": "Password must be at most 72 characters",
+      "passwordStrength": "Use uppercase, lowercase letters and a number",
+      "passwordMatch": "Passwords do not match"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "network": "Unable to reach the server. Please check your connection."
+    }
+  },
+  "Account": {
+    "title": "My account",
+    "greeting": "Welcome, {name}",
+    "subtitle": "Your bookings and saved trips will appear here.",
+    "profile": "Profile",
+    "email": "Email",
+    "memberSince": "Member since",
+    "logoutAll": "Log out from all devices"
+  },
+  "Admin": {
+    "title": "Admin dashboard",
+    "subtitle": "Manage website content, tours and customers.",
+    "comingSoon": "Content management tools are coming next."
+  },
+  "Common": {
+    "loading": "Loading…"
+  }
+}
